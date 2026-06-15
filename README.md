@@ -1,0 +1,2 @@
+# psicoacceptance
+Blog de psicoacceptance
